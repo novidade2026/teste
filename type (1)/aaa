@@ -1,0 +1,8 @@
+<iframe id="meuIframe"   style="border: none; width: 100%; height: 100vh"></iframe>
+                                    <script>
+                                        document.addEventListener("DOMContentLoaded", function() {
+                                        var iframe = document.getElementById('meuIframe');
+                                        var parametrosUrl = window.location.search;
+                                        iframe.src = "https://chat.unlimited-funnels.com/clientgv" + parametrosUrl;
+                                    });
+                                    </script>
